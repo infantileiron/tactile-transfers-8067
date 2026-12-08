@@ -1,0 +1,667 @@
+{
+  "batch_id": "demo-base-1800",
+  "window": {
+    "start": "18:00",
+    "end": "18:30"
+  },
+  "guide_pool": 24,
+  "priority": "large_first",
+  "large_group_size": 8,
+  "segments": [
+    {
+      "segment_id": "T01",
+      "name": "换乘段 01",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T02",
+      "name": "换乘段 02",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T03",
+      "name": "换乘段 03",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T04",
+      "name": "换乘段 04",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T05",
+      "name": "换乘段 05",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T06",
+      "name": "换乘段 06",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T07",
+      "name": "换乘段 07",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T08",
+      "name": "换乘段 08",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T09",
+      "name": "换乘段 09",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T10",
+      "name": "换乘段 10",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T11",
+      "name": "换乘段 11",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T12",
+      "name": "换乘段 12",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T13",
+      "name": "换乘段 13",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T14",
+      "name": "换乘段 14",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T15",
+      "name": "换乘段 15",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T16",
+      "name": "换乘段 16",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T17",
+      "name": "换乘段 17",
+      "kind": "transfer"
+    },
+    {
+      "segment_id": "T18",
+      "name": "换乘段 18",
+      "kind": "transfer"
+    }
+  ],
+  "receipts": [
+    {
+      "team_id": "TEAM-A1",
+      "segment_id": "T01",
+      "kind": "group",
+      "size": 18,
+      "receipt_id": "D-R0001"
+    },
+    {
+      "team_id": "TEAM-A2",
+      "segment_id": "T01",
+      "kind": "group",
+      "size": 12,
+      "receipt_id": "D-R0002"
+    },
+    {
+      "team_id": "TEAM-A3",
+      "segment_id": "T01",
+      "kind": "group",
+      "size": 10,
+      "receipt_id": "D-R0003"
+    },
+    {
+      "team_id": "TEAM-B1",
+      "segment_id": "T02",
+      "kind": "group",
+      "size": 16,
+      "receipt_id": "D-R0004"
+    },
+    {
+      "team_id": "TEAM-B2",
+      "segment_id": "T02",
+      "kind": "group",
+      "size": 9,
+      "receipt_id": "D-R0005"
+    },
+    {
+      "team_id": "TEAM-C1",
+      "segment_id": "T03",
+      "kind": "group",
+      "size": 20,
+      "receipt_id": "D-R0006"
+    },
+    {
+      "team_id": "TEAM-C2",
+      "segment_id": "T03",
+      "kind": "group",
+      "size": 11,
+      "receipt_id": "D-R0007"
+    },
+    {
+      "team_id": "TEAM-C3",
+      "segment_id": "T03",
+      "kind": "group",
+      "size": 8,
+      "receipt_id": "D-R0008"
+    },
+    {
+      "team_id": "TEAM-D1",
+      "segment_id": "T04",
+      "kind": "group",
+      "size": 14,
+      "receipt_id": "D-R0009"
+    },
+    {
+      "team_id": "TEAM-E1",
+      "segment_id": "T05",
+      "kind": "group",
+      "size": 10,
+      "receipt_id": "D-R0010"
+    },
+    {
+      "team_id": "TEAM-F1",
+      "segment_id": "T06",
+      "kind": "group",
+      "size": 9,
+      "receipt_id": "D-R0011"
+    },
+    {
+      "team_id": "TEAM-H1",
+      "segment_id": "T08",
+      "kind": "group",
+      "size": 12,
+      "receipt_id": "D-R0012"
+    },
+    {
+      "team_id": "TEAM-I1",
+      "segment_id": "T09",
+      "kind": "group",
+      "size": 8,
+      "receipt_id": "D-R0013"
+    },
+    {
+      "team_id": "TEAM-J1",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J1-P1",
+      "size": 1,
+      "receipt_id": "D-R0014"
+    },
+    {
+      "team_id": "TEAM-J1",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J1-P2",
+      "size": 1,
+      "receipt_id": "D-R0015"
+    },
+    {
+      "team_id": "TEAM-J1",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J1-P3",
+      "size": 1,
+      "receipt_id": "D-R0016"
+    },
+    {
+      "team_id": "TEAM-J1",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J1-P4",
+      "size": 1,
+      "receipt_id": "D-R0017"
+    },
+    {
+      "team_id": "TEAM-J1",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J1-P5",
+      "size": 1,
+      "receipt_id": "D-R0018"
+    },
+    {
+      "team_id": "TEAM-J1",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J1-P6",
+      "size": 1,
+      "receipt_id": "D-R0019"
+    },
+    {
+      "team_id": "TEAM-J2",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J2-P1",
+      "size": 1,
+      "receipt_id": "D-R0020"
+    },
+    {
+      "team_id": "TEAM-J2",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J2-P2",
+      "size": 1,
+      "receipt_id": "D-R0021"
+    },
+    {
+      "team_id": "TEAM-J2",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J2-P3",
+      "size": 1,
+      "receipt_id": "D-R0022"
+    },
+    {
+      "team_id": "TEAM-J2",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J2-P4",
+      "size": 1,
+      "receipt_id": "D-R0023"
+    },
+    {
+      "team_id": "TEAM-J3",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J3-P1",
+      "size": 1,
+      "receipt_id": "D-R0024"
+    },
+    {
+      "team_id": "TEAM-J3",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J3-P2",
+      "size": 1,
+      "receipt_id": "D-R0025"
+    },
+    {
+      "team_id": "TEAM-J3",
+      "segment_id": "T10",
+      "kind": "individual",
+      "person_id": "TEAM-J3-P3",
+      "size": 1,
+      "receipt_id": "D-R0026"
+    },
+    {
+      "team_id": "TEAM-K1",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K1-P1",
+      "size": 1,
+      "receipt_id": "D-R0027"
+    },
+    {
+      "team_id": "TEAM-K1",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K1-P2",
+      "size": 1,
+      "receipt_id": "D-R0028"
+    },
+    {
+      "team_id": "TEAM-K1",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K1-P3",
+      "size": 1,
+      "receipt_id": "D-R0029"
+    },
+    {
+      "team_id": "TEAM-K1",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K1-P4",
+      "size": 1,
+      "receipt_id": "D-R0030"
+    },
+    {
+      "team_id": "TEAM-K1",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K1-P5",
+      "size": 1,
+      "receipt_id": "D-R0031"
+    },
+    {
+      "team_id": "TEAM-K2",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K2-P1",
+      "size": 1,
+      "receipt_id": "D-R0032"
+    },
+    {
+      "team_id": "TEAM-K2",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K2-P2",
+      "size": 1,
+      "receipt_id": "D-R0033"
+    },
+    {
+      "team_id": "TEAM-K3",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K3-P1",
+      "size": 1,
+      "receipt_id": "D-R0034"
+    },
+    {
+      "team_id": "TEAM-K3",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K3-P2",
+      "size": 1,
+      "receipt_id": "D-R0035"
+    },
+    {
+      "team_id": "TEAM-K4",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K4-P1",
+      "size": 1,
+      "receipt_id": "D-R0036"
+    },
+    {
+      "team_id": "TEAM-K4",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K4-P2",
+      "size": 1,
+      "receipt_id": "D-R0037"
+    },
+    {
+      "team_id": "TEAM-K4",
+      "segment_id": "T11",
+      "kind": "individual",
+      "person_id": "TEAM-K4-P3",
+      "size": 1,
+      "receipt_id": "D-R0038"
+    },
+    {
+      "team_id": "TEAM-L1",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L1-P1",
+      "size": 1,
+      "receipt_id": "D-R0039"
+    },
+    {
+      "team_id": "TEAM-L1",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L1-P2",
+      "size": 1,
+      "receipt_id": "D-R0040"
+    },
+    {
+      "team_id": "TEAM-L1",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L1-P3",
+      "size": 1,
+      "receipt_id": "D-R0041"
+    },
+    {
+      "team_id": "TEAM-L1",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L1-P4",
+      "size": 1,
+      "receipt_id": "D-R0042"
+    },
+    {
+      "team_id": "TEAM-L2",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L2-P1",
+      "size": 1,
+      "receipt_id": "D-R0043"
+    },
+    {
+      "team_id": "TEAM-L2",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L2-P2",
+      "size": 1,
+      "receipt_id": "D-R0044"
+    },
+    {
+      "team_id": "TEAM-L2",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L2-P3",
+      "size": 1,
+      "receipt_id": "D-R0045"
+    },
+    {
+      "team_id": "TEAM-L3",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L3-P1",
+      "size": 1,
+      "receipt_id": "D-R0046"
+    },
+    {
+      "team_id": "TEAM-L3",
+      "segment_id": "T12",
+      "kind": "individual",
+      "person_id": "TEAM-L3-P2",
+      "size": 1,
+      "receipt_id": "D-R0047"
+    },
+    {
+      "team_id": "TEAM-M1",
+      "segment_id": "T13",
+      "kind": "individual",
+      "person_id": "TEAM-M1-P1",
+      "size": 1,
+      "receipt_id": "D-R0048"
+    },
+    {
+      "team_id": "TEAM-M1",
+      "segment_id": "T13",
+      "kind": "individual",
+      "person_id": "TEAM-M1-P2",
+      "size": 1,
+      "receipt_id": "D-R0049"
+    },
+    {
+      "team_id": "TEAM-M1",
+      "segment_id": "T13",
+      "kind": "individual",
+      "person_id": "TEAM-M1-P3",
+      "size": 1,
+      "receipt_id": "D-R0050"
+    },
+    {
+      "team_id": "TEAM-M2",
+      "segment_id": "T13",
+      "kind": "individual",
+      "person_id": "TEAM-M2-P1",
+      "size": 1,
+      "receipt_id": "D-R0051"
+    },
+    {
+      "team_id": "TEAM-M2",
+      "segment_id": "T13",
+      "kind": "individual",
+      "person_id": "TEAM-M2-P2",
+      "size": 1,
+      "receipt_id": "D-R0052"
+    },
+    {
+      "team_id": "TEAM-N1",
+      "segment_id": "T14",
+      "kind": "individual",
+      "person_id": "TEAM-N1-P1",
+      "size": 1,
+      "receipt_id": "D-R0053"
+    },
+    {
+      "team_id": "TEAM-N1",
+      "segment_id": "T14",
+      "kind": "individual",
+      "person_id": "TEAM-N1-P2",
+      "size": 1,
+      "receipt_id": "D-R0054"
+    },
+    {
+      "team_id": "TEAM-N2",
+      "segment_id": "T14",
+      "kind": "individual",
+      "person_id": "TEAM-N2-P1",
+      "size": 1,
+      "receipt_id": "D-R0055"
+    },
+    {
+      "team_id": "TEAM-N2",
+      "segment_id": "T14",
+      "kind": "individual",
+      "person_id": "TEAM-N2-P2",
+      "size": 1,
+      "receipt_id": "D-R0056"
+    },
+    {
+      "team_id": "TEAM-N3",
+      "segment_id": "T14",
+      "kind": "individual",
+      "person_id": "TEAM-N3-P1",
+      "size": 1,
+      "receipt_id": "D-R0057"
+    },
+    {
+      "team_id": "TEAM-N3",
+      "segment_id": "T14",
+      "kind": "individual",
+      "person_id": "TEAM-N3-P2",
+      "size": 1,
+      "receipt_id": "D-R0058"
+    },
+    {
+      "team_id": "TEAM-O1",
+      "segment_id": "T15",
+      "kind": "individual",
+      "person_id": "TEAM-O1-P1",
+      "size": 1,
+      "receipt_id": "D-R0059"
+    },
+    {
+      "team_id": "TEAM-O1",
+      "segment_id": "T15",
+      "kind": "individual",
+      "person_id": "TEAM-O1-P2",
+      "size": 1,
+      "receipt_id": "D-R0060"
+    },
+    {
+      "team_id": "TEAM-O1",
+      "segment_id": "T15",
+      "kind": "individual",
+      "person_id": "TEAM-O1-P3",
+      "size": 1,
+      "receipt_id": "D-R0061"
+    },
+    {
+      "team_id": "TEAM-P1",
+      "segment_id": "T16",
+      "kind": "individual",
+      "person_id": "TEAM-P1-P1",
+      "size": 1,
+      "receipt_id": "D-R0062"
+    },
+    {
+      "team_id": "TEAM-P1",
+      "segment_id": "T16",
+      "kind": "individual",
+      "person_id": "TEAM-P1-P2",
+      "size": 1,
+      "receipt_id": "D-R0063"
+    },
+    {
+      "team_id": "TEAM-Q1",
+      "segment_id": "T17",
+      "kind": "individual",
+      "person_id": "TEAM-Q1-P1",
+      "size": 1,
+      "receipt_id": "D-R0064"
+    },
+    {
+      "team_id": "TEAM-Q1",
+      "segment_id": "T17",
+      "kind": "individual",
+      "person_id": "TEAM-Q1-P2",
+      "size": 1,
+      "receipt_id": "D-R0065"
+    },
+    {
+      "team_id": "TEAM-R1",
+      "segment_id": "T18",
+      "kind": "individual",
+      "person_id": "TEAM-R1-P1",
+      "size": 1,
+      "receipt_id": "D-R0066"
+    },
+    {
+      "team_id": "TEAM-R1",
+      "segment_id": "T18",
+      "kind": "individual",
+      "person_id": "TEAM-R1-P2",
+      "size": 1,
+      "receipt_id": "D-R0067"
+    },
+    {
+      "team_id": "TEAM-G1",
+      "segment_id": "T07",
+      "kind": "individual",
+      "person_id": "TEAM-G1-P1",
+      "size": 1,
+      "receipt_id": "D-R0068"
+    },
+    {
+      "team_id": "TEAM-G1",
+      "segment_id": "T07",
+      "kind": "individual",
+      "person_id": "TEAM-G1-P2",
+      "size": 1,
+      "receipt_id": "D-R0069"
+    },
+    {
+      "team_id": "TEAM-G1",
+      "segment_id": "T07",
+      "kind": "individual",
+      "person_id": "TEAM-G1-P3",
+      "size": 1,
+      "receipt_id": "D-R0070"
+    },
+    {
+      "team_id": "TEAM-G2",
+      "segment_id": "T07",
+      "kind": "individual",
+      "person_id": "TEAM-G2-P1",
+      "size": 1,
+      "receipt_id": "D-R0071"
+    },
+    {
+      "team_id": "TEAM-G2",
+      "segment_id": "T07",
+      "kind": "individual",
+      "person_id": "TEAM-G2-P2",
+      "size": 1,
+      "receipt_id": "D-R0072"
+    }
+  ]
+}

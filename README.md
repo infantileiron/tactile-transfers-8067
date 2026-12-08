@@ -25,6 +25,23 @@ python3 -m unittest
 - 校准下一版路线得分
 - 临停路线立即停止推荐
 
+## 晚高峰值守清单（18:00–18:30）
+
+`app/roster/` 实现十八个换乘段分配二十四名引导员的值守清单：整团/拆分
+回执按队伍归一、形态等价；封闭（临停）段不排人且名额重分配；大团优先/
+小团优先由调度策略切换；草稿支持上一稿/新稿的一次性原子切换，同批回执
+重跑幂等、不重复计数。80k 回执/520 段下清单规划 p95 ≪ 30ms、峰值
+RSS ≈ 62–67MB（上限 128MB）。
+
+```sh
+python3 -m app.roster demo                 # 完整业务演练与自检
+python3 -m app.roster build examples/roster-request.json
+python3 -m app.roster bench                # 性能/内存 SLO 核验（退出码 0 即达标）
+python3 -m app roster examples/roster-request.json
+```
+
+字段契约、API 与性能口径见 [值守清单说明](docs/roster.md)。
+
 ## HTTP 服务
 
 设置三个不同的 CATALOG_*_TOKEN 后运行 `python3 -m app serve --seed`。使用 Docker 时，也可运行 `docker compose up --build`。默认绑定同机的 8000 端口。

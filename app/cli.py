@@ -63,6 +63,21 @@ def command_handler(args, service, actor):
 
 def main(argv=None):
     args = parser().parse_args(argv)
+    if args.command == "roster":
+        # 值守清单子系统自带 JSON CLI 与退出码，直接委托，避免经过目录服务。
+        from app.roster.cli import main as roster_main
+
+        if getattr(args, "bench", False):
+            roster_argv = ["bench", "--receipts", str(args.receipts),
+                           "--segments", str(args.segments),
+                           "--iterations", str(args.iterations)]
+        elif getattr(args, "input", None):
+            roster_argv = ["build", args.input]
+            if getattr(args, "compact", False):
+                roster_argv.append("--compact")
+        else:
+            roster_argv = ["demo"]
+        return roster_main(roster_argv)
     logging.basicConfig(level=logging.WARNING)
     try:
         actor = cli_actor(args.actor, args.role)

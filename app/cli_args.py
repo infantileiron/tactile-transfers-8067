@@ -40,4 +40,12 @@ def parser():
     serve.add_argument("--host", default="127.0.0.1")
     serve.add_argument("--port", default=8000, type=int)
     serve.add_argument("--seed", action="store_true")
+    roster = commands.add_parser("roster", help="Generate the 18:00-18:30 transfer-segment guide roster")
+    roster.add_argument("input", nargs="?", help="Roster request JSON path; omitted for the built-in demo")
+    roster.add_argument("--demo", action="store_true", help="Run the full narrative scenario")
+    roster.add_argument("--bench", action="store_true", help="Run the 80k-receipt / 520-segment benchmark")
+    roster.add_argument("--compact", action="store_true", help="Emit compact JSON for a build")
+    roster.add_argument("--receipts", type=int, default=80_000)
+    roster.add_argument("--segments", type=int, default=520)
+    roster.add_argument("--iterations", type=int, default=200)
     return root
